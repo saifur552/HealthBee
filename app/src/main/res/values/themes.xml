@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.HealthBee" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_sky_blue</item>
+        <item name="colorPrimaryVariant">@color/primary_dark_sky_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:windowBackground">@color/background_color</item>
+        <item name="colorControlNormal">@color/white</item>
+    </style>
+
+    <style name="Theme.HealthBee" parent="Base.Theme.HealthBee" />
+
+    <style name="Toolbar.TitleText" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

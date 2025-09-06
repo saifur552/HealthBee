@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_medicine">
+
+    <fragment
+        android:id="@+id/navigation_medicine"
+        android:name="com.example.healthbee.ui.medicine.MedicineFragment"
+        android:label="Medicine Reminders"
+        tools:layout="@layout/fragment_medicine" />
+
+    <fragment
+        android:id="@+id/navigation_notes"
+        android:name="com.example.healthbee.ui.notes.NotesFragment"
+        android:label="Health Notes"
+        tools:layout="@layout/fragment_notes" />
+    <fragment
+        android:id="@+id/navigation_chatbot"
+        android:name="com.example.healthbee.ui.chatbot.ChatbotFragment"
+        android:label="Health Assistant"
+        tools:layout="@layout/fragment_chatbot" />
+    <fragment
+        android:id="@+id/navigation_appointments"
+        android:name="com.example.healthbee.ui.appointment.AppointmentFragment"
+        android:label="Doctor Appointments"
+        tools:layout="@layout/fragment_appointment" />
+
+    <fragment
+        android:id="@+id/navigation_water"
+        android:name="com.example.healthbee.ui.water.WaterFragment"
+        android:label="Water Tracker"
+        tools:layout="@layout/fragment_water" />
+    <fragment
+        android:id="@+id/navigation_emergency"
+        android:name="com.example.healthbee.ui.emergency.EmergencyFragment"
+        android:label="Emergency"
+        tools:layout="@layout/fragment_emergency" />
+
+    <fragment
+        android:id="@+id/navigation_more"
+        android:name="com.example.healthbee.ui.more.MoreFragment"
+        android:label="More"
+        tools:layout="@layout/fragment_more" >
+        <action
+            android:id="@+id/action_navigation_more_to_navigation_water"
+            app:destination="@id/navigation_water" />
+        <action
+            android:id="@+id/action_navigation_more_to_navigation_emergency"
+            app:destination="@id/navigation_emergency" />
+    </fragment>
+</navigation>
