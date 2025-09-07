@@ -14,13 +14,9 @@ class HomeActivity : AppCompatActivity() {
         binding = ActivityHomeBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // Set a listener on our button
         binding.buttonGetStarted.setOnClickListener {
-            // Create an intent to launch MainActivity
             val intent = Intent(this, MainActivity::class.java)
             startActivity(intent)
-
-            // Finish this activity so the user can't go back to it
             finish()
         }
     }
